@@ -474,3 +474,4 @@ docker run -p 5000:5000 sha256:d029c9c813f65cf837a542f0c5296bf5bef106fb8f496b70e
 ![alt text](image-3.png)
 
 - just hit the stop button 
+- re-initialized docker learning
